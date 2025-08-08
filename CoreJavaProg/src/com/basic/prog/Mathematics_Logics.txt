@@ -1,0 +1,14 @@
+Circle:
+
+Area     : 22/7 * R^2
+Diameter : d = 2r
+
+Circumference of a circle: C= πd(2πr)
+
+Trangle :
+
+Area : 1/2 bh
+perimeter : s = a + b + c /2
+  = (s(s-a)(s-b)(s-c))1/2
+
+

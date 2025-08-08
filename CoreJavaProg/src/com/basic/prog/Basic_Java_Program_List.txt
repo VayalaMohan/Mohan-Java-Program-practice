@@ -1,0 +1,4 @@
+http://www.java-examples.com/basic-java-examples
+https://beginnersbook.com/java-tutorial-for-beginners-with-examples/
+http://www.instanceofjava.com/2016/03/core-java-interview-programs-freshers.html
+https://www.guvi.in/blogs/top-10-java-programs-for-freshers/
