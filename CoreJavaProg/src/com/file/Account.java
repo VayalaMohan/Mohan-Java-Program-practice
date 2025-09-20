@@ -5,8 +5,8 @@ import java.io.Serializable;
 public class Account implements Serializable {
 	
 	private String name;
-	private String address;
-	private int salary;
+	private static String address;
+	private transient int salary;
 	
 	public Account(String name, String address, int salary) {
 		super();

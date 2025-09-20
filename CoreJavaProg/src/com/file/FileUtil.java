@@ -16,7 +16,7 @@ public class FileUtil {
 	public static void main(String[] args) throws Exception {
 		byte[] buffer = new byte[1024];
 		
-		Account acc = new Account("mohan", "tc palem", 10);		
+		Account acc = new Account("vayala", "Tampa", 55);
 		System.out.println(acc.toString());
 		
 		File file =  new File("C:\\File");
@@ -33,7 +33,6 @@ public class FileUtil {
 			System.out.println(fileName);
 		}
 		
-		
 		try(FileOutputStream os = new FileOutputStream("C:\\File\\account.txt");
 				ObjectOutputStream oos = new ObjectOutputStream(os)) {
 			
@@ -49,8 +48,6 @@ public class FileUtil {
 			System.out.println(aa.toString());
 			
 		}
-		
-		
 		
 		System.out.println("successfullt stored...");
 		

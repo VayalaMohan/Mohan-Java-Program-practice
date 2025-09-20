@@ -1,33 +1,23 @@
 package com.oops;
 
-import java.util.Scanner;
-
-public class A {
+public class A implements University{
 	
-	public static void main(String[] argh) {
+	public static void getBal() {
+		System.out.println("A getBal()");
+	}
+	
+	 public void getSal() {
+		 System.out.println("A getSal()");
+	}
+	
+	public static void main(String[] args) {
 		
+		University.getBal();
+		University u = new A();
+		u.getSal();
+		//u.getBal();
 		
-		//Scanner in = new Scanner(System.in);
-		//int t = in.nextInt();
-		//for (int i = 0; i < t; i++) {
-			int a = 5;//in.nextInt();
-			int b = 3;//in.nextInt();
-			int n = 5;//in.nextInt();
-			if (b > 0 && n >= 1) {
-				for (int k = 0; k < n; k++) {
-					int result = 5;
-					int sum = 0;
-					for (int j = 0; j <= k; j++) {
-						sum = (int) (Math.pow(2, j) * b);
-						//System.out.println("sum"+sum);
-						result = result + sum;
-					}
-					System.out.print(result + " ");
-				}
-				System.out.println();
-			}
-
-		//}
-		//in.close();
+		A a =new A();
+		a.getBal();
 	}
 }

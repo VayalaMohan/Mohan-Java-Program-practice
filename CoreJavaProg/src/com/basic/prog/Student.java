@@ -57,7 +57,7 @@ public class Student implements Comparable<Student> {
 		
 		public int compare(Student s1, Student s2) {
 			
-			return s1.getRank() - s2.getRank();
+			return Integer.compare(s1.getRank(), s2.getRank());
 		}
 	};
 	

@@ -2,7 +2,7 @@ package com.oops;
 
 public abstract class Organization {
 	
-	Organization() {
+	public Organization() {
 		System.out.println("Organization Constructor");
 	}
 	
@@ -14,7 +14,19 @@ public abstract class Organization {
 	abstract void personalAddress();
 	
 	public static void main(String[] args) {
-		//new AbstracttUtil();		
+		new Organization() {
+
+			@Override
+			void healthInsurance() {
+				// TODO Auto-generated method stub
+				
+			}
+
+			@Override
+			void personalAddress() {
+				// TODO Auto-generated method stub
+				
+			}};
 	}
 
 }

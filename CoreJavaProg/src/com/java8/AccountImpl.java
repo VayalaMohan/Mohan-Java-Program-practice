@@ -28,6 +28,7 @@ public class AccountImpl implements Account {
 	
 	public static void main(String[] args) {
 		Account.getBal();
+		//Account.getAccountNumber()
 		Account pa = new AccountImpl();
 		pa.getAccountNumber();		
 	}

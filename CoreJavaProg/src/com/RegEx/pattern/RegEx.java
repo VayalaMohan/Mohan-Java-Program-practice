@@ -17,9 +17,9 @@ public class RegEx {
 		// x-  -> only one, x? -> 0 or 1 time, x+ -> 1 or more time , x* -> 0 or more times.
 		
 		//email validation
-		String string = "^[a-zA-Z1-9_.-]+@+synechron+.com$";
+		String string = "^[a-zA-Z1-9_.-]+@[a-zA-Z1-9_.-]+$";
 		Pattern pattern = Pattern.compile(string);
-		Matcher matcher = pattern.matcher("mohan123@synechron.com");
+		Matcher matcher = pattern.matcher("##@gmail.com");
 		
 		if(matcher.find()) {
 			System.out.println("email Matching....");
@@ -28,15 +28,26 @@ public class RegEx {
 		}
 		
 		//phone number validation
-		String phonenumber = "^\\d{4}$";
+		String phonenumber = "^[a-zA-Z0-9]";
 		Pattern phonePattern = Pattern.compile(phonenumber);
-		Matcher phoneMatcher = phonePattern.matcher("1235");
+		Matcher phoneMatcher = phonePattern.matcher("12345vayalaAWS_.$");
 		
 		if(phoneMatcher.find()) {
 			System.out.println("Valid phone number....");
 		} else {
 			System.out.println("InValid phone number....");
 		}
+		
+		//name validation
+		String namenumber = "^\\w{10}$";
+		Pattern namePattern = Pattern.compile(namenumber);
+		Matcher nameMatcher = namePattern.matcher("1234mohanv");		
+		if(nameMatcher.find()) {
+			System.out.println("Valid Name....");
+		} else {
+			System.out.println("InValid Name....");
+		}
+		
 		
 		//file name
 		String fileName = "[a-zA-Z0-9]+[.]txt$";
@@ -47,9 +58,9 @@ public class RegEx {
 		for(String filename: fileList) {
 			Matcher fileNameMatcher = fileNamePattern.matcher(filename);
 			if(fileNameMatcher.find()) {
-				//System.out.println("Valid file : "+ filename);
+				System.out.println("Valid file : "+ filename);
 			} else {
-				//System.out.println("InValid file : "+ filename);
+				System.out.println("InValid file : "+ filename);
 			}
 		}
 	

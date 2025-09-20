@@ -72,7 +72,8 @@ public class Account implements Comparable<Account>{
 		list.add(new Account("zebra", 10, 1000));
 		list.add(new Account("zzz", 3, 20));
 		list.add(new Account("babu", 8, 10000));
-		Collections.sort(list, COM_ACCNO);
+		//Collections.sort(list, COM_ACCNO);
+		Collections.sort(list);
 		
 		//list.sort((s1, s2) -> s1.getName().compareTo(s2.getName()));
 		//Comparable

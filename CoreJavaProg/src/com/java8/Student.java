@@ -2,10 +2,9 @@ package com.java8;
 
 public class Student {
 	
-	public String name;
-	public int rollNum;
-	public Address address;
-	
+	private String name;
+	private int rollNum;
+	private Address address;
 	
 	public Student(String name, int rollNum, Address address) {
 		super();
@@ -20,18 +19,14 @@ public class Student {
 	public void setName(String name) {
 		this.name = name;
 	}
+
 	public int getRollNum() {
 		return rollNum;
 	}
+
 	public void setRollNum(int rollNum) {
 		this.rollNum = rollNum;
 	}
-	public Address getAddress() {
-		return address;
-	}
-	public void setAddress(Address address) {
-		this.address = address;
-	}
 	
-	
+
 }

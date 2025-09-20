@@ -1,25 +1,15 @@
 package com.java8;
 
-@FunctionalInterface
-public interface Account {//Runnable, Callable
+public interface Account {
 	
-	boolean createAccount();
+	public int getBalance(int amount);
 	
-    default int getAccountNumber() {
-    	System.out.println("Parent getAccountNumber");
-    	return 1;
-    }
-    default int salary() { 
-    	System.out.println("Parent salary method(){}:");
-    	return 100;
-    }
-    public static int getBal() {
-    	System.out.println("Parent getBal(){}");
-    	return 200;
-    }
-    static int getAccNum() {
-    	System.out.println("Parent getAccNum(){}");
-    	return 2;
-    }
-    
+	default float getSalary(float amount) {
+		return amount;
+	}
+	
+	static int getHike(int amount, int hike) {
+		return amount * (hike/100);
+	}
+
 }

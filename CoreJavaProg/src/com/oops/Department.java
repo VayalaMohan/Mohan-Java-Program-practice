@@ -9,14 +9,25 @@ public abstract class Department {
 	}
 	
 	Department() {
-		
 	}
+	
+	public void getBal() {
+		System.out.println("getBal()");
+	}
+	
+	public abstract void getSal();
+	
 	
 	public static void main(String[] args) {
 		
 		Department de = new Department() {
-		};
-		System.out.println(de.branch);
+
+			@Override
+			public void getSal() {
+				// TODO Auto-generated method stub
+				
+			}};
+		de.getBal();
 	}
 	
 

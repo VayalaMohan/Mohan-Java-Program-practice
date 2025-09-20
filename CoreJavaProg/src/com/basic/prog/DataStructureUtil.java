@@ -1,9 +1,9 @@
 package com.basic.prog;
 
 import java.util.ArrayList;
-import java.util.Enumeration;
 import java.util.LinkedList;
 import java.util.List;
+import java.util.Queue;
 import java.util.Stack;
 import java.util.Vector;
 public class DataStructureUtil {
@@ -14,6 +14,8 @@ public class DataStructureUtil {
 		List<String> linList = new LinkedList<String>();
 		Vector<String> vector = new Vector<String>();
 		Stack<String> stack = new Stack<String>();
+		Queue<String> queue = new LinkedList<String>();
+		queue.peek();
 	
 		linList.add("ww1");
 		linList.add("ww2");

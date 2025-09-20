@@ -6,15 +6,19 @@ import java.io.IOException;
 public class Parent extends GrandParent {
 	
 	public static int a =10;
-	int b = 23;
+	public int b =10;
+	int $ = 23;
+	float c = 2000;
+	double d = 1000.0000d;
 	
 	static {
 		System.out.println("Parent static");
 	}
 	
 	Parent() {
-		//this(10);
-		System.out.println("Parent Constructor");
+		super(10);
+		System.out.println("Parent Constructor : "+ super.accno);
+		
 	}
 	
 	/*Parent(int a) throws FileNotFoundException{
@@ -25,7 +29,7 @@ public class Parent extends GrandParent {
 		System.out.println("Parent -gtM1");
 	}
 	
-	void getM2() {
+	public static void getM2() {
 		System.out.println("Parent -gtM2");
 	}
 	
@@ -33,6 +37,7 @@ public class Parent extends GrandParent {
 		
 		GrandParent p = new Parent();
 		p.getM1();	
+		p.getM2();
 		
 		/*Child c  = new Child();
 		System.out.println(c.b);*/

@@ -1,20 +1,18 @@
 package mohan.collection.practice;
 
 import java.util.HashMap;
-import java.util.Hashtable;
 import java.util.Map;
-import java.util.TreeMap;
 
 public class MapUtil {
 
 	public static void main(String[] args) {
 		
-		/*Map<String, String> mapA = new HashMap<String, String>();
+		Map<String, String> mapA = new HashMap<String, String>();
 		
-		mapA.put(null, "element 1");
 		mapA.put("key1", "element 1");
+	    mapA.put(null, "element 2");
 		mapA.put("key2", "element 2");
-		System.out.println(mapA);*/
+		System.out.println(mapA);
 		
        /*Map<String, String> mapB = new Hashtable<>();
 		
@@ -23,13 +21,12 @@ public class MapUtil {
        mapB.put("a", "element a");
 	   System.out.println(mapB);*/
 	   
-	   Map<String, String> mapc = new TreeMap<>();
-		
-	   mapc.put(null, "element 1");
-	   mapc.put("b", "element 1");
-	   mapc.put("z", "element 2");
-	   mapc.put("a", "element a");
-	   System.out.println(mapc);
+		/*
+		 * Map<String, String> mapc = new TreeMap<>();
+		 * 
+		 * mapc.put(null, "element 1"); mapc.put("b", "element 1"); mapc.put("z",
+		 * "element 2"); mapc.put("a", "element a"); System.out.println(mapc);
+		 */
 		
 		
 		/*mapA.remove("key3");
